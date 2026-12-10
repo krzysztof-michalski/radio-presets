@@ -2,7 +2,7 @@
   "audio": {
     "isRealtime": true,
     "hasPlaylist": false,
-    "streamUrl": "http://broadcast.infomaniak.ch/energyzuerich-high.mp3"
+    "streamUrl": "http://energyzuerich.ice.infomaniak.ch/energyzuerich-high.mp3"
   },
   "imageUrl": "",
   "name": "Energy Zürich",
