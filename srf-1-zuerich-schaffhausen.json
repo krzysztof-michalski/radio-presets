@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://stream.srg-ssr.ch/m/regi_zh_sh/mp3_128"
+  },
+  "imageUrl": "",
+  "name": "SRF 1 Zürich Schaffhausen",
+  "streamType": "liveRadio"
+}

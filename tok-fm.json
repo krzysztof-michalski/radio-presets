@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://radiostream.pl/tuba10-1.mp3"
+  },
+  "imageUrl": "",
+  "name": "TOK FM",
+  "streamType": "liveRadio"
+}

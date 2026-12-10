@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://ic1.smcdn.pl/2260-1.mp3"
+  },
+  "imageUrl": "",
+  "name": "Eska Szczecin",
+  "streamType": "liveRadio"
+}

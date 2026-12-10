@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://rs202-krk.rmfstream.pl/rmf_fm"
+  },
+  "imageUrl": "",
+  "name": "RMF FM",
+  "streamType": "liveRadio"
+}

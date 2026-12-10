@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://zt.cdn.eurozet.pl/zet-net.mp3"
+  },
+  "imageUrl": "",
+  "name": "Radio ZET",
+  "streamType": "liveRadio"
+}
